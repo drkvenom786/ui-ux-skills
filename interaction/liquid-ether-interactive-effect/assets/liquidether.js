@@ -1,5 +1,5 @@
 /**
- * LiquidEther Component (Vanilla JS adaptation of React Bits LiquidEther)
+ * LiquidEther Component (Vanilla JS adaptation of Interactive UI LiquidEther)
  * GPU-accelerated Navier-Stokes fluid dynamics on WebGL2
  */
 (function (global) {

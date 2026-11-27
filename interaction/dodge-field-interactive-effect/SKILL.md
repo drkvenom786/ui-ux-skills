@@ -182,7 +182,7 @@ export default function EasterEgg() {
         patience={4}
         onDodge={(count) => console.log(`Dodged ${count} times!`)}
         onRelent={() => console.log('I give up!')}
-        onCatch={() => alert('You caught the discount code: REACTBITS20')}
+        onCatch={() => alert('You caught the discount code: SPECIAL20')}
       />
     </div>
   );

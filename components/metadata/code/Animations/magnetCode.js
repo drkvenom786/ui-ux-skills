@@ -7,7 +7,7 @@ export const magnet = {
   usage: `import Magnet from './Magnet'
 
 <Magnet padding={100} magnetStrength={2}>
-  <button>Star React Bits on GitHub</button>
+  <button>Star Interactive UI on GitHub</button>
 </Magnet>`,
   code,
   tailwind,

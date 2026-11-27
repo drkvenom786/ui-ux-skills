@@ -1,6 +1,6 @@
 /**
  * FallingText - Interactive 2D Physics Kinetic Typography Engine (Vanilla JS)
- * Inspired by React Bits <FallingText />
+ * Inspired by Interactive <FallingText />
  * Requires: Matter.js (window.Matter or global Matter)
  */
 (function (global) {

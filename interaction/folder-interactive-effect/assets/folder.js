@@ -1,5 +1,5 @@
 /**
- * Folder 3D Component (Vanilla JS adaptation of React Bits Folder)
+ * Folder 3D Component (Vanilla JS adaptation of Interactive UI Folder)
  * Realistic 3D perspective folder with spring physics, drag & drop, and peek/zoom.
  */
 (function (global) {

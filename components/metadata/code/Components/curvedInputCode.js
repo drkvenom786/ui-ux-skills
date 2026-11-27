@@ -8,7 +8,7 @@ export const curvedInput = {
   usage: `import CurvedInput from './CurvedInput'
 
 <CurvedInput
-  placeholder="david@reactbits.dev"
+  placeholder="user@example.com"
   buttonText="Get Started"
   theme="dark"
   bend={28}

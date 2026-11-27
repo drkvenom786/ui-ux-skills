@@ -1,5 +1,5 @@
 /**
- * GlitchText Component (Vanilla JS adaptation of React Bits GlitchText)
+ * GlitchText Component (Vanilla JS adaptation of Interactive UI GlitchText)
  * Multi-mode procedural text slicing, RGB shift, scanlines & glyph noise
  */
 (function (global) {

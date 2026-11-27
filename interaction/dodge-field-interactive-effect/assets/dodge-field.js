@@ -1,6 +1,6 @@
 /**
  * DodgeField.js - Standalone Vanilla JS Evasive Catch-Me Interactive Button
- * Inspired by React Bits <DodgeField />
+ * Inspired by Interactive <DodgeField />
  * 
  * Features:
  * - Dynamic cursor evasion with vector bearing calculation

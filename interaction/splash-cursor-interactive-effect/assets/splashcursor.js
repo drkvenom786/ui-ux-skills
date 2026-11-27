@@ -1,6 +1,6 @@
 /**
  * SplashCursor - Interactive WebGL2 Fluid Ink Cursor Dynamics Engine (Vanilla JS)
- * Inspired by React Bits <SplashCursor />
+ * Inspired by Interactive <SplashCursor />
  * Pure WebGL2 - zero external dependencies
  */
 (function (global) {

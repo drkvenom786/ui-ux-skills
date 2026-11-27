@@ -26,7 +26,7 @@ export const StaggeredMenu = ({
 
   className,
 
-  logoUrl = '/src/assets/logos/reactbits-gh-white.svg',
+  logoUrl = '/src/assets/logos/logo-white.svg',
 
   menuButtonColor = '#fff',
 
@@ -748,7 +748,7 @@ export const StaggeredMenu = ({
 
           <img
 
-            src={logoUrl || '/src/assets/logos/reactbits-gh-white.svg'}
+            src={logoUrl || '/src/assets/logos/logo-white.svg'}
 
             alt="Logo"
 

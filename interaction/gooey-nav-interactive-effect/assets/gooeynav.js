@@ -1,6 +1,6 @@
 /**
  * GooeyNav - Interactive WebGL2 Liquid Metaball Navigation Engine (Vanilla JS)
- * Inspired by React Bits <GooeyNav />
+ * Inspired by Interactive <GooeyNav />
  * Pure WebGL2 + SVG clip-path - zero external dependencies
  */
 (function (global) {

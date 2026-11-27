@@ -23,8 +23,7 @@ export const scrollFloat = {
   stretch={2.3}
   smoothing={0}
 >
-  React Bits
-</ScrollFloat>`,
+  Interactive </ScrollFloat>`,
   code,
   css,
   tailwind,

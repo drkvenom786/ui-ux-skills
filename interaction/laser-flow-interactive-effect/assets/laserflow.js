@@ -1,5 +1,5 @@
 /**
- * LaserFlow Component (Vanilla JS adaptation of React Bits LaserFlow)
+ * LaserFlow Component (Vanilla JS adaptation of Interactive UI LaserFlow)
  * GPU-accelerated volumetric laser beam with surface impact, corner spill, and atmospheric fog
  */
 (function (global) {

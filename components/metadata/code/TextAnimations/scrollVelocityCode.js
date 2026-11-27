@@ -9,7 +9,7 @@ export const scrollVelocity = {
   usage: `import ScrollVelocity from './ScrollVelocity';
 
 <ScrollVelocity
-  texts={['React Bits', 'Scroll Down']}
+  texts={['Interactive UI', 'Scroll Down']}
   velocity={100}
   skewWithVelocity={16}
   scaleWithVelocity={0.18}

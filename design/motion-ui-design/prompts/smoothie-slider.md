@@ -1,4 +1,4 @@
-# Smoothie Slider — MotionSites Prompt (free tier, harvested from public get-prompt endpoint)
+# Smoothie Slider — Motion Design Studio Prompt (free tier, harvested from public get-prompt endpoint)
 
 > Build spec captured from Motion Design free prompt `smoothie-slider`. Use as a prompt-preset template for product-landing micro-interaction sites.
 

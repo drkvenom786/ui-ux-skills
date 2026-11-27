@@ -1,7 +1,7 @@
 # Motion UI Design — Build Award-Winning Interactive 3D Websites
 
-Skill for designing and building sites like reactbits.dev, threeui.com, Motion Design,
-21st.dev, and ReactBits Pro templates (Arclight, 3D Portfolio, etc.).
+Skill for designing and building award-winning interactive 3D websites, threeui.com,
+21st.dev, and interactive UI Pro templates (Arclight, 3D Portfolio, etc.).
 
 ## When to use
 Any request for: 3D website, motion site, interactive landing page, awwwards-style site,
@@ -13,7 +13,7 @@ animated portfolio, SaaS landing with hero motion, WebGL/Three.js scenes.
 - @react-three/fiber + @react-three/drei + three for 3D/WebGL
 - GSAP + ScrollTrigger for scroll choreography
 - Lenis (lenis/react) for smooth scrolling
-- Optional: OGL for lightweight shaders, reactbits.dev components via CLI (`npx shadcn@latest add "#>-<variant>-<lang>-<type>"`)
+- Optional: OGL for lightweight shaders, interactive component libraries via CLI (`npx shadcn@latest add "#>-<variant>-<lang>-<type>"`)
 
 ## Design DNA (distilled from the 4 reference sites)
 1. **Dark-first**: near-black bg (#050508–#0a0a12), subtle grid/aurora backdrops.
@@ -92,4 +92,4 @@ Each file below is a full build spec (~20–80KB) captured from Motion Design's 
 
 1. Copy the whole `motion-ui-design/` folder (SKILL.md + prompts/ + any code snippets) into the target AI's skills directory.
 2. Enable it in that AI's Skills screen.
-3. Now that AI can design and build MotionSites/ReactBits-Pro-grade interactive 3D sites using the same rules, stack, and prompt presets.
+3. Now that AI can design and build professional-grade interactive 3D sites using the same rules, stack, and prompt presets.

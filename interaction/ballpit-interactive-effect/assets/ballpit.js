@@ -1,6 +1,6 @@
 /**
  * Ballpit - Interactive WebGL2 3D Physics Ballpit Engine (Vanilla JS)
- * Inspired by React Bits <Ballpit /> (Kevin Levron)
+ * Inspired by Interactive <Ballpit /> (Kevin Levron)
  * Pure WebGL2 - zero external dependencies
  */
 (function (global) {

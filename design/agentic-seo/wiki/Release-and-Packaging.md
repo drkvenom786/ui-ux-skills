@@ -4,7 +4,7 @@
 
 Current release: `v3.0.0`
 
-https://github.com/Bhanunamikaze/Agentic-SEO-Skill/releases/tag/v3.0.0
+https://github.com/drkvenom786/ui-ux-skills/releases/tag/v3.0.0
 
 Published assets:
 

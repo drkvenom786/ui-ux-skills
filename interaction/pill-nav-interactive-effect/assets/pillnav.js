@@ -1,6 +1,6 @@
 /**
  * PillNav - Interactive Floating Pill Navbar Engine (Vanilla JS)
- * Inspired by React Bits <PillNav />
+ * Inspired by Interactive <PillNav />
  * Zero external dependencies - pure CSS & Web Animations API
  */
 (function (global) {

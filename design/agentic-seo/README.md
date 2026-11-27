@@ -2,7 +2,7 @@
 
 An LLM-first SEO analysis skill for agent IDEs and AI coding assistants, with 16 specialized sub-skills, 10 specialist agents, and 89 scripts used as evidence collectors and workflow automation.
 
-For detailed installation guidance, example prompts, report generation, troubleshooting, and the full script inventory, see the **[Agentic SEO Skill Wiki](https://github.com/Bhanunamikaze/Agentic-SEO-Skill/wiki)**.
+For detailed installation guidance, example prompts, report generation, troubleshooting, and the full script inventory, see the **[Agentic SEO Skill Wiki](docs/wiki)**.
 
 ## IDE Compatibility
 
@@ -35,7 +35,7 @@ python3 scripts/reference_freshness.py resources/references --max-age-days 90
 
 ### Key Script Inventory
 
-The README only highlights the scripts most users reach for first. See the full 89-script list with purpose notes in the [Script Inventory wiki](https://github.com/Bhanunamikaze/Agentic-SEO-Skill/wiki/Script-Inventory).
+The README only highlights the scripts most users reach for first. See the full 89-script list with purpose notes in the [Script Inventory wiki](docs/wiki).
 
 | Script | Best for |
 |---|---|
@@ -149,22 +149,22 @@ All `--online` commands below download the latest release package from GitHub au
 **Linux / macOS:**
 ```bash
 # Default: installs to every target at once
-curl -fsSL https://raw.githubusercontent.com/Bhanunamikaze/Agentic-SEO-Skill/main/install.sh | bash -s -- --online
+curl -fsSL install.sh | bash -s -- --online
 
 # Claude Code only
-curl -fsSL https://raw.githubusercontent.com/Bhanunamikaze/Agentic-SEO-Skill/main/install.sh | bash -s -- --online --target claude
+curl -fsSL install.sh | bash -s -- --online --target claude
 
 # User-wide (Claude + Codex)
-curl -fsSL https://raw.githubusercontent.com/Bhanunamikaze/Agentic-SEO-Skill/main/install.sh | bash -s -- --online --target global
+curl -fsSL install.sh | bash -s -- --online --target global
 
 # Every target, scoped to a project
-curl -fsSL https://raw.githubusercontent.com/Bhanunamikaze/Agentic-SEO-Skill/main/install.sh | bash -s -- --online --target all --project-dir /path/to/your/project
+curl -fsSL install.sh | bash -s -- --online --target all --project-dir /path/to/your/project
 ```
 
 **Windows (PowerShell 7+):**
 ```powershell
 # Download installer, then run with --online
-irm https://raw.githubusercontent.com/Bhanunamikaze/Agentic-SEO-Skill/main/install.ps1 -OutFile install.ps1
+irm install.ps1 -OutFile install.ps1
 
 # Default: installs to every target at once
 powershell -ExecutionPolicy Bypass -File .\install.ps1 --online
@@ -179,7 +179,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 --online --target all --p
 ### From source
 
 ```bash
-git clone https://github.com/Bhanunamikaze/Agentic-SEO-Skill.git
+git clone https://github.com/drkvenom786/ui-ux-skills.git
 cd Agentic-SEO-Skill
 
 # Claude Code (most common)
@@ -231,7 +231,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 --target all --project-di
 
 **Safer remote install (download, inspect, run):**
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/Bhanunamikaze/Agentic-SEO-Skill/main/install.sh
+curl -fsSLO install.sh
 less install.sh                  # review before running
 bash install.sh --online
 ```
@@ -277,7 +277,7 @@ The skill will auto-trigger when you mention SEO-related keywords in your IDE. T
 
 ## 💬 Example Prompts (hackingdream.net)
 
-For expanded copy-paste prompt templates across full audits, technical SEO, schema, content, GEO/AEO, local SEO, ecommerce, and GitHub SEO, see the [Example Prompts wiki](https://github.com/Bhanunamikaze/Agentic-SEO-Skill/wiki/Example-Prompts).
+For expanded copy-paste prompt templates across full audits, technical SEO, schema, content, GEO/AEO, local SEO, ecommerce, and GitHub SEO, see the [Example Prompts wiki](docs/wiki).
 
 ### How Prompts Route to Agents & Scripts
 

@@ -1,5 +1,5 @@
 /**
- * GlowCursor Component (Vanilla JS adaptation of React Bits GlowCursor)
+ * GlowCursor Component (Vanilla JS adaptation of Interactive UI GlowCursor)
  * GPU-accelerated Navier-Stokes fluid light glow on WebGL2
  */
 (function (global) {

@@ -119,4 +119,4 @@ These are not slop, but they are what a cleaned up screen falls back to when nob
 
 ---
 
-Part of unslop by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), CC BY 4.0. Keep this credit in copies and adaptations.
+Part of unslop by the Design System, CC BY 4.0. Keep this credit in copies and adaptations.

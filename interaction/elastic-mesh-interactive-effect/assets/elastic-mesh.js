@@ -1,6 +1,6 @@
 /**
  * ElasticMesh.js - Standalone Vanilla JS WebGL2 3D Squishy Inflated Text & Logo Mesh
- * Inspired by React Bits <ElasticMesh />
+ * Inspired by Interactive <ElasticMesh />
  * 
  * Features:
  * - Real-time 2D distance transform & Poisson inflation field solver

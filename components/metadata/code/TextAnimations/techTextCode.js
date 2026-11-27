@@ -10,7 +10,7 @@ export const techText = {
 
 <div style={{ width: '100%', height: '480px', position: 'relative' }}>
   <TechText
-    text="React Bits"
+    text="Interactive UI"
     fontWeight={600}
     fontSize={150}
     reveal="letter"

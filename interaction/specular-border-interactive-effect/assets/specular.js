@@ -1,6 +1,6 @@
 /**
  * Specular Interactive Border & Button Engine
- * GPU-accelerated specular light tracing along element borders (originating from React Bits SpecularButton)
+ * GPU-accelerated specular light tracing along element borders (originating from the interactive components library SpecularButton)
  */
 (function (global) {
   'use strict';

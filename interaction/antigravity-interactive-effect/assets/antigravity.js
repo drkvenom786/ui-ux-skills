@@ -1,5 +1,5 @@
 /**
- * Antigravity Component (Vanilla JS adaptation of React Bits Antigravity)
+ * Antigravity Component (Vanilla JS adaptation of Interactive UI Antigravity)
  * GPU-accelerated WebGL2 instanced particle physics simulation featuring
  * dynamic magnetic attractor rings, wave undulation, Oklab color palettes, and click bursts.
  */

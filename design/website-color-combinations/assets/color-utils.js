@@ -1,7 +1,7 @@
 /**
  * Website Color Combinations & WCAG Contrast Engine
  * Zero-dependency utility for web color theory, contrast auditing, and token generation.
- * Inspired by Onething Design's 2026 Color Combinations Architecture.
+ * Inspired by Curated Professional 2026 Color Combinations Architecture.
  */
 
 (function (root, factory) {

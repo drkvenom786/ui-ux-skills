@@ -1,6 +1,6 @@
 /**
  * Dock.js - Standalone Vanilla JS macOS-style Interactive Dock
- * Inspired by React Bits <Dock />
+ * Inspired by Interactive <Dock />
  * 
  * Features:
  * - Damped harmonic spring magnification physics

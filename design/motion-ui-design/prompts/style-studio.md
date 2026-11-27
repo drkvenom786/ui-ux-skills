@@ -1,4 +1,4 @@
-# MotionSites Prompt — VELL Character Creator / Virtual Styling Studio
+# Motion Design Studio Prompt — VELL Character Creator / Virtual Styling Studio
 **Source:** Motion Design · Category: Interactive/Styling · Type: Free · Exact asset URLs captured live
 
 **Prompt text (exact, captured live):**

@@ -21,8 +21,7 @@ export const glitchText = {
   shadowColors={['#ff0000', '#00ffff']}
   className='custom-class'
 >
-  React Bits
-</GlitchText>`,
+  Interactive </GlitchText>`,
   code,
   css,
   tailwind,

@@ -1,4 +1,4 @@
-# MotionSites Prompt — Print Gallery (Zestwell Citrus Season)
+# Motion Design Studio Prompt — Print Gallery (Zestwell Citrus Season)
 **Source:** Motion Design · Category: Art/Gallery · Type: Free · Exact asset URLs captured live
 
 **Prompt text (exact, captured live):**

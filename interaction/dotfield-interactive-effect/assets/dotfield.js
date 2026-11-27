@@ -1,5 +1,5 @@
 /**
- * DotField WebGL2 effect (Vanilla JS adaptation of React Bits DotField)
+ * DotField WebGL2 effect (Vanilla JS adaptation of Interactive UI DotField)
  * High-performance, responsive particle grid with lens warp, glow, and waves.
  */
 (function (global) {

@@ -1,5 +1,5 @@
 /**
- * Lanyard Component (Vanilla JS adaptation of React Bits Lanyard)
+ * Lanyard Component (Vanilla JS adaptation of Interactive UI Lanyard)
  * 3D Interactive physics lanyard card with Three.js, Verlet cloth strap,
  * rigid-body card dynamics, holographic iridescent foil shader, and click-to-flip.
  * 

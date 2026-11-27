@@ -1,6 +1,6 @@
 /**
  * InfiniteSpiral.js - Standalone Vanilla JS 3D Cylindrical Spiral Gallery
- * Inspired by React Bits <InfiniteSpiral />
+ * Inspired by Interactive <InfiniteSpiral />
  * 
  * Features:
  * - 3D cylindrical helix layout with continuous circular wrap

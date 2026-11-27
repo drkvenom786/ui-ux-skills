@@ -1,5 +1,5 @@
 /**
- * ParticleText Component (Vanilla JS adaptation of React Bits ParticleText)
+ * ParticleText Component (Vanilla JS adaptation of Interactive UI ParticleText)
  * Dynamic kinetic typography sampled into interactive particles with physics,
  * intro choreography (gather, rain, spiral, scan), cursor repulsion, and click bursts.
  */
@@ -81,7 +81,7 @@
     if (!ctx || !layerCtx || !probeCtx) return null;
 
     const settings = {
-      text: options.text ?? 'React Bits',
+      text: options.text ?? 'Interactive UI',
       particleSize: options.particleSize ?? 2,
       density: options.density ?? 4,
       color: options.color ?? 'currentColor',

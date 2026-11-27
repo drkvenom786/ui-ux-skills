@@ -1,4 +1,4 @@
-# MotionSites Prompt — Embers Foundry
+# Motion Design Studio Prompt — Embers Foundry
 **Source:** Motion Design · Category: Cinematic/Gate · Type: Free · Exact asset URLs captured live
 
 **Prompt text (exact, captured live):**

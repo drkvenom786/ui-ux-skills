@@ -1,6 +1,6 @@
 /**
  * SlingButton.js - Standalone Vanilla JS Elastic Pull-to-Send Slingshot Button
- * Inspired by React Bits <SlingButton />
+ * Inspired by Interactive <SlingButton />
  * 
  * Features:
  * - Dynamic SVG tangent elastic band catenary calculations

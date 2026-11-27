@@ -1,4 +1,4 @@
-# MotionSites Prompt — 3D Jack Portfolio Hero
+# Motion Design Studio Prompt — 3D Jack Portfolio Hero
 **Source:** Motion Design · Category: Portfolio · Type: Free
 
 **Prompt text (exact, captured live):**
