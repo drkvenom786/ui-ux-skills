@@ -1,6 +1,6 @@
 ---
 name: particle-text-interactive-effect
-description: Integrates interactive ParticleText kinetic typography effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with particle sampling, 4 intro choreographies (gather, rain, spiral, scan), cursor repulsion, spring-damped click bursts, and motion-reactive heat glow.
+description: Integrates interactive ParticleText kinetic typography effects component into web applications (React, Next.js, and Vanilla HTML/JS) with particle sampling, 4 intro choreographies (gather, rain, spiral, scan), cursor repulsion, spring-damped click bursts, and motion-reactive heat glow.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # ParticleText Interactive Effect
 
-A GPU-friendly Canvas 2D kinetic typography engine (originating from React Bits' `ParticleText`). It rasterizes text into discrete glyph targets, spawns hundreds or thousands of interactive particles, choreographs their assembly via 4 distinct intro styles (`gather`, `rain`, `spiral`, `scan`), and responds to cursor repulsion, spring-damped click explosions, and motion-reactive thermal glow.
+A GPU-friendly Canvas 2D kinetic typography engine (originating component' `ParticleText`). It rasterizes text into discrete glyph targets, spawns hundreds or thousands of interactive particles, choreographs their assembly via 4 distinct intro styles (`gather`, `rain`, `spiral`, `scan`), and responds to cursor repulsion, spring-damped click explosions, and motion-reactive thermal glow.
 
 ---
 
@@ -143,7 +143,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 | Prop / Option | Type | Default | Description |
 |---|---|---|---|
-| `text` | string | `'React Bits'` | Text string sampled into particle targets. |
+| `text` | string | `'Interactive Components'` | Text string sampled into particle targets. |
 | `color` | string | `'currentColor'` | Particle color at rest. Uses surrounding CSS computed text color by default. |
 | `highlightColor` | string | `'#ff5a36'` | Color particles assume while moving or repelled. Also colors the bloom glow and scanline. |
 | `intro` | `'gather' \| 'rain' \| 'spiral' \| 'scan'` | `'gather'` | Intro choreography: gather pulls points together; rain falls from above; spiral swirls inward; scan sweeps a laser line. |

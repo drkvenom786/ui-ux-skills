@@ -1,6 +1,6 @@
 ---
 name: glitch-text-interactive-effect
-description: Integrates interactive multi-mode GlitchText effects (slices, rgb, scan, noise) from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with procedural tearing, horizontal displacement bands, chromatic aberration shadows, and animated flowing gradient support.
+description: Integrates interactive multi-mode GlitchText effects (slices, rgb, scan, noise) component into web applications (React, Next.js, and Vanilla HTML/JS) with procedural tearing, horizontal displacement bands, chromatic aberration shadows, and animated flowing gradient support.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-04
@@ -8,7 +8,7 @@ date_added: 2026-11-04
 
 # GlitchText Interactive Effect
 
-A high-performance text glitch and displacement animation engine (originating from React Bits' `GlitchText`). Features 4 distinct glitch algorithms:
+A high-performance text glitch and displacement animation engine (originating component' `GlitchText`). Features 4 distinct glitch algorithms:
 1. **`slices`**: Procedural horizontal bands slicing and displacing sideways with chromatic fringe shadows.
 2. **`rgb`**: Split red/green/blue or dual-channel chromatic aberration with jitter offsets.
 3. **`scan`**: Vertical scanning beam displacement traversing the text height.
@@ -157,6 +157,6 @@ When applied to gradient text (`background: linear-gradient(...)` with `-webkit-
 ## 5. Assets
 
 Component source files are stored in `assets/`:
-- [`GlitchText.jsx`](assets/GlitchText.jsx): Full React Bits component implementation.
+- [`GlitchText.jsx`](assets/GlitchText.jsx): Full Interactive Components component implementation.
 - [`GlitchText.css`](assets/GlitchText.css): Multi-mode glitch styling, CSS masks, slice clipping, and gradient text support.
 - [`glitchtext.js`](assets/glitchtext.js): Standalone Vanilla JS adaptation with IntersectionObserver auto-pause.

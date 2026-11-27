@@ -1,6 +1,6 @@
 ---
 name: ballpit-interactive-effect
-description: Integrates interactive WebGL2 Ballpit 3D floating and bouncy sphere physics simulation effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with PBR shading (satin, matte, gloss, frosted, metal), spatial hash collisions, cursor obstacle interaction, click shockwaves, and ambient occlusion.
+description: Integrates interactive WebGL2 Ballpit 3D floating and bouncy sphere physics simulation effects component into web applications (React, Next.js, and Vanilla HTML/JS) with PBR shading (satin, matte, gloss, frosted, metal), spatial hash collisions, cursor obstacle interaction, click shockwaves, and ambient occlusion.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # Ballpit Interactive Effect
 
-An ultra-high-performance WebGL2 3D physics ballpit engine originating from React Bits' `<Ballpit />` (inspired by Kevin Levron). It simulates hundreds or thousands of bouncing, floating, or stacking physical spheres using instanced raymarched sphere imposters, physically based materials (`satin`, `matte`, `gloss`, `frosted`, `metal`), spatial hash grid collision detection, cursor obstacle repulsion, pointer drag-and-throw interaction, and click shockwave bursts.
+An ultra-high-performance WebGL2 3D physics ballpit engine originating component' `<Ballpit />` (inspired by Kevin Levron). It simulates hundreds or thousands of bouncing, floating, or stacking physical spheres using instanced raymarched sphere imposters, physically based materials (`satin`, `matte`, `gloss`, `frosted`, `metal`), spatial hash grid collision detection, cursor obstacle repulsion, pointer drag-and-throw interaction, and click shockwave bursts.
 
 ---
 

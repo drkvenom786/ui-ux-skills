@@ -1,6 +1,6 @@
 ---
 name: sling-button-interactive-effect
-description: Integrates interactive SlingButton elastic pull-to-send slingshot buttons from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with SVG tangent catenary bands, nonlinear rubberband drag, armed power arcs, recoil snap-through physics, and directional particle bursts.
+description: Integrates interactive SlingButton elastic pull-to-send slingshot buttons component into web applications (React, Next.js, and Vanilla HTML/JS) with SVG tangent catenary bands, nonlinear rubberband drag, armed power arcs, recoil snap-through physics, and directional particle bursts.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # SlingButton Interactive Effect
 
-An elastic pull-to-send slingshot button originating from React Bits' `<SlingButton />`. It delivers a tactile physical interaction where pulling the pad stretches an elastic tension band away from its resting seat, loads an animated power indicator arc, and snaps through the seat upon release to launch a directional cone of particles while triggering the send action.
+An elastic pull-to-send slingshot button originating component' `<SlingButton />`. It delivers a tactile physical interaction where pulling the pad stretches an elastic tension band away from its resting seat, loads an animated power indicator arc, and snaps through the seat upon release to launch a directional cone of particles while triggering the send action.
 
 ---
 

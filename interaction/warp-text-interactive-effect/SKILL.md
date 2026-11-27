@@ -1,6 +1,6 @@
 ---
 name: warp-text-interactive-effect
-description: Integrates interactive WebGL2 WarpText and fluid glass refraction effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with ambient wave undulation, interactive cursor lens lensing (bulge, pinch, swirl), chromatic dispersion, click shockwave ripples, and dual support for both typography and fluid image warping.
+description: Integrates interactive WebGL2 WarpText and fluid glass refraction effects component into web applications (React, Next.js, and Vanilla HTML/JS) with ambient wave undulation, interactive cursor lens lensing (bulge, pinch, swirl), chromatic dispersion, click shockwave ripples, and dual support for both typography and fluid image warping.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-04

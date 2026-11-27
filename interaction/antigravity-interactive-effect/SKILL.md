@@ -1,6 +1,6 @@
 ---
 name: antigravity-interactive-effect
-description: Integrates interactive WebGL2 Antigravity magnetic particle ring and gravity-defying field effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with instanced geometry, Oklab color palettes, harmonic wave undulations, spring-damped click bursts, and autonomous orbital drift.
+description: Integrates interactive WebGL2 Antigravity magnetic particle ring and gravity-defying field effects component into web applications (React, Next.js, and Vanilla HTML/JS) with instanced geometry, Oklab color palettes, harmonic wave undulations, spring-damped click bursts, and autonomous orbital drift.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # Antigravity Interactive Effect
 
-A high-performance GPU-accelerated particle field simulation in WebGL2 (originating from React Bits' `Antigravity`). It renders up to 20,000 instanced particles in real time, pulling them into a customizable magnetic attractor ring that undulates with harmonic wave ripples, tracks the cursor, and unleashes powerful kinetic shockwaves on click release.
+A high-performance GPU-accelerated particle field simulation in WebGL2 (originating component' `Antigravity`). It renders up to 20,000 instanced particles in real time, pulling them into a customizable magnetic attractor ring that undulates with harmonic wave ripples, tracks the cursor, and unleashes powerful kinetic shockwaves on click release.
 
 ---
 

@@ -1,11 +1,11 @@
 ---
 name: website-color-combinations
-description: Expert website color palette selection, color harmony theory, WCAG contrast auditing, and 60-30-10 distribution based on Onething Design's 2026 45 Best Website Color Combinations guide. Covers 45 battle-tested palettes across 9 distinct aesthetic categories, industry-specific recommendations (Fintech, Healthcare, SaaS, Consulting, E-Commerce, Hospitality, Food, Portfolio), color psychology matrix, dark mode adaptation formulas, design token architecture, and anti-pattern checklists.
+description: Expert website color palette selection, color harmony theory, WCAG contrast auditing, and 60-30-10 distribution based on Modern Web Design's 2026 45 Best Website Color Combinations guide. Covers 45 battle-tested palettes across 9 distinct aesthetic categories, industry-specific recommendations (Fintech, Healthcare, SaaS, Consulting, E-Commerce, Hospitality, Food, Portfolio), color psychology matrix, dark mode adaptation formulas, design token architecture, and anti-pattern checklists.
 ---
 
 # Website Color Combinations & Palette Design Systems (2026 Edition)
 
-A comprehensive, production-grade guide and design token system for selecting, balancing, and implementing website color palettes. Based on research from [Onething Design](https://www.onething.design/post/best-colour-combinations-for-websites), cognitive visual psychology (Lindgaard et al., 2006), and W3C WCAG 2.1 accessibility benchmarks.
+A comprehensive, production-grade guide and design token system for selecting, balancing, and implementing website color palettes. Based on research from [Modern Web Design](#), cognitive visual psychology (Lindgaard et al., 2006), and W3C WCAG 2.1 accessibility benchmarks.
 
 > [!IMPORTANT]
 > People form an initial impression of a website in approximately **50 milliseconds**—long before they read a single headline. Color is the primary sensory anchor that establishes immediate credibility, dictates visual hierarchy, guides interactive actions, and solidifies brand recall.

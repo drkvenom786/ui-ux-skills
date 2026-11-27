@@ -1,6 +1,6 @@
 ---
 name: splash-cursor-interactive-effect
-description: Integrates interactive WebGL2 SplashCursor fluid ink dynamics effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with Navier-Stokes advection, vorticity confinement, multi-pass bloom glow pyramids, normal-mapped surface shading, rainbow spectrum cycling, and click splash bursts.
+description: Integrates interactive WebGL2 SplashCursor fluid ink dynamics effects component into web applications (React, Next.js, and Vanilla HTML/JS) with Navier-Stokes advection, vorticity confinement, multi-pass bloom glow pyramids, normal-mapped surface shading, rainbow spectrum cycling, and click splash bursts.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # SplashCursor Interactive Effect
 
-A GPU-accelerated WebGL2 fluid ink cursor simulation originating from React Bits' `<SplashCursor />`. It renders high-definition Navier-Stokes fluid advection trails behind mouse and touch gestures, featuring curling vorticity eddies, Jacobi Poisson pressure projection, dynamic normal-mapped surface ripple shading, multi-pass optical bloom pyramids, and procedural 7-droplet crown splash bursts upon clicking.
+A GPU-accelerated WebGL2 fluid ink cursor simulation originating component' `<SplashCursor />`. It renders high-definition Navier-Stokes fluid advection trails behind mouse and touch gestures, featuring curling vorticity eddies, Jacobi Poisson pressure projection, dynamic normal-mapped surface ripple shading, multi-pass optical bloom pyramids, and procedural 7-droplet crown splash bursts upon clicking.
 
 ---
 

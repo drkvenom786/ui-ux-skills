@@ -1,6 +1,6 @@
 ---
 name: lanyard-interactive-effect
-description: Integrates interactive 3D Lanyard card physics components from React Bits into web applications (React, Next.js, and Vanilla HTML/JS with Three.js) with Verlet cloth strap mechanics, rigid-body card dynamics, holographic iridescent foil shaders, and click-to-flip.
+description: Integrates interactive 3D Lanyard card physics components component into web applications (React, Next.js, and Vanilla HTML/JS with Three.js) with Verlet cloth strap mechanics, rigid-body card dynamics, holographic iridescent foil shaders, and click-to-flip.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -38,7 +38,7 @@ date_added: 2026-11-05
 >    - **PRESERVE NATURAL 3D CLOTH BENDING & TWISTING**: The ribbon must dynamically bend, flex, twist, and undulate with Three.js Verlet cloth physics (`angle = -sim.twist * Math.pow(Math.min(1, progress / Math.max(held, 0.001)), 1.3)`). At `progress = 0` (top anchor pin), the ribbon is pinned flat against the wall, and curves smoothly down to the card clamp. Never freeze or flatten ribbon bending.
 >    - **BALANCED MEDIUM RIBBON LENGTH**: The ribbon length must be medium and balanced (`strapLength: 0.28–0.35`, screen drop $\approx 90–120\text{px}$), never overly elongated to push the card offscreen or into the taskbar, nor too short to crowd the pin or make the strap rigid. Bottom card clearance must be maintained at $\ge 30\text{px}$.
 
-A GPU-accelerated interactive 3D physics badge and lanyard engine powered by Three.js (originating from React Bits' `Lanyard`). The card hangs from a flexible fabric strap simulated via Position-Based Dynamics (PBD) and Verlet integration. Visitors can drag, stretch, throw, and click the card to flip it over, revealing custom front and back artwork with realistic specular reflections and holographic foil grating.
+A GPU-accelerated interactive 3D physics badge and lanyard engine powered by Three.js (originating component' `Lanyard`). The card hangs from a flexible fabric strap simulated via Position-Based Dynamics (PBD) and Verlet integration. Visitors can drag, stretch, throw, and click the card to flip it over, revealing custom front and back artwork with realistic specular reflections and holographic foil grating.
 
 ---
 

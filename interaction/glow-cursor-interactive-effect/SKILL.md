@@ -1,6 +1,6 @@
 ---
 name: glow-cursor-interactive-effect
-description: Integrates interactive WebGL2 GlowCursor fluid light trails and click burst effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with real-time Navier-Stokes fluid advection, MacCormack correction, 5-level bloom pyramids, and dark/light ink themes.
+description: Integrates interactive WebGL2 GlowCursor fluid light trails and click burst effects component into web applications (React, Next.js, and Vanilla HTML/JS) with real-time Navier-Stokes fluid advection, MacCormack correction, 5-level bloom pyramids, and dark/light ink themes.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # GlowCursor Interactive Effect
 
-A GPU-accelerated interactive fluid light and cursor glow engine (originating from React Bits' `GlowCursor`). The simulation runs an incompressible Navier-Stokes fluid dynamics solver coupled with a 5-level hierarchical bloom pyramid in WebGL2, leaving luminous, drifting vapor trails that react to pointer speed, inertia, and click bursts.
+A GPU-accelerated interactive fluid light and cursor glow engine (originating component' `GlowCursor`). The simulation runs an incompressible Navier-Stokes fluid dynamics solver coupled with a 5-level hierarchical bloom pyramid in WebGL2, leaving luminous, drifting vapor trails that react to pointer speed, inertia, and click bursts.
 
 ---
 

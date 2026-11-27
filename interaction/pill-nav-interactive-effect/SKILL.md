@@ -1,6 +1,6 @@
 ---
 name: pill-nav-interactive-effect
-description: Integrates interactive PillNav floating navbar components from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with split/joined layouts, circular ink-fill rollout hover effects, spring-physics gliding active pills, sliding dot indicators, and auto-collapsing shape-morphing mobile menus.
+description: Integrates interactive PillNav floating navbar components component into web applications (React, Next.js, and Vanilla HTML/JS) with split/joined layouts, circular ink-fill rollout hover effects, spring-physics gliding active pills, sliding dot indicators, and auto-collapsing shape-morphing mobile menus.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # PillNav Interactive Effect
 
-A floating pill navbar originating from React Bits' `<PillNav />`. It delivers a tactile, mobile-responsive navigation experience with split or joined capsule layouts, rotating logo buttons, spring-physics active pill glides, circular ink-fill text rollovers, sliding dot indicators, and shape-morphing mobile hamburger drawer panels.
+A floating pill navbar originating component' `<PillNav />`. It delivers a tactile, mobile-responsive navigation experience with split or joined capsule layouts, rotating logo buttons, spring-physics active pill glides, circular ink-fill text rollovers, sliding dot indicators, and shape-morphing mobile hamburger drawer panels.
 
 ---
 

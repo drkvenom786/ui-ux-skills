@@ -8,7 +8,7 @@ date_added: 2026-11-04
 
 # LiquidEther Interactive WebGL2 Fluid Effect
 
-A GPU-accelerated Navier-Stokes fluid simulation component (originating from React Bits) that renders high-performance ethereal liquid swirls with mouse/touch drag currents, click bursts, automatic ambient idle stirring, customizable multi-stop color palettes, and glassmorphic synergy.
+A GPU-accelerated Navier-Stokes fluid simulation component (originating component) that renders high-performance ethereal liquid swirls with mouse/touch drag currents, click bursts, automatic ambient idle stirring, customizable multi-stop color palettes, and glassmorphic synergy.
 
 ---
 
@@ -134,6 +134,6 @@ export default function ProjectsBackground() {
 
 ## 5. Asset Files
 
-- [LiquidEther.jsx](file:///C:/Users/V%20E%20N%20O%20M/.gemini/config/skills/liquid-ether-interactive-effect/assets/LiquidEther.jsx): Full React Bits component source.
+- [LiquidEther.jsx](file:///C:/Users/V%20E%20N%20O%20M/.gemini/config/skills/liquid-ether-interactive-effect/assets/LiquidEther.jsx): Full Interactive Components component source.
 - [LiquidEther.css](file:///C:/Users/V%20E%20N%20O%20M/.gemini/config/skills/liquid-ether-interactive-effect/assets/LiquidEther.css): Minimal layout and canvas sizing styles.
 - [liquidether.js](file:///C:/Users/V%20E%20N%20O%20M/.gemini/config/skills/liquid-ether-interactive-effect/assets/liquidether.js): Standalone vanilla WebGL2 JavaScript engine.

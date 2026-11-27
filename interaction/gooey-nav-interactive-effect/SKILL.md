@@ -1,6 +1,6 @@
 ---
 name: gooey-nav-interactive-effect
-description: Integrates interactive WebGL2 GooeyNav liquid metaball navigation bars from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with signed distance field (SDF) blending, cubic Bézier droplet trajectories, spring-damped wobble physics, and dual-layer text color inversion clip paths.
+description: Integrates interactive WebGL2 GooeyNav liquid metaball navigation bars component into web applications (React, Next.js, and Vanilla HTML/JS) with signed distance field (SDF) blending, cubic Bézier droplet trajectories, spring-damped wobble physics, and dual-layer text color inversion clip paths.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # GooeyNav Interactive Effect
 
-A state-of-the-art liquid metaball navigation bar originating from React Bits' `<GooeyNav />`. It renders an interactive active pill that dynamically dissolves into organic fluid droplets upon item selection, sends them flying along randomized cubic Bézier trajectories, merges them seamlessly with signed distance fields (SDFs), and wobbles into the destination item with harmonic spring physics.
+A state-of-the-art liquid metaball navigation bar originating component' `<GooeyNav />`. It renders an interactive active pill that dynamically dissolves into organic fluid droplets upon item selection, sends them flying along randomized cubic Bézier trajectories, merges them seamlessly with signed distance fields (SDFs), and wobbles into the destination item with harmonic spring physics.
 
 ---
 

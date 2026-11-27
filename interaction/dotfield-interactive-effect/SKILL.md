@@ -8,7 +8,7 @@ date_added: 2026-11-04
 
 # DotField Interactive WebGL2 Effect
 
-A GPU-accelerated interactive particle grid component (originating from React Bits) that renders high-performance dots with spring-physics cursor lens distortion, OkLab-based perceptual color gradients, harmonic wave displacement, and cursor bloom glow.
+A GPU-accelerated interactive particle grid component (originating component) that renders high-performance dots with spring-physics cursor lens distortion, OkLab-based perceptual color gradients, harmonic wave displacement, and cursor bloom glow.
 
 ## Overview & Architecture
 

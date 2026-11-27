@@ -1,6 +1,6 @@
 ---
 name: elastic-mesh-interactive-effect
-description: Integrates interactive WebGL2 ElasticMesh 3D inflated squishy text and logo effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with signed distance fields (SDF), Poisson inflation solvers, 480 Hz continuum spring lattice simulation, poke/grab deformation, and PBR materials (balloon, chrome, jelly, clay).
+description: Integrates interactive WebGL2 ElasticMesh 3D inflated squishy text and logo effects component into web applications (React, Next.js, and Vanilla HTML/JS) with signed distance fields (SDF), Poisson inflation solvers, 480 Hz continuum spring lattice simulation, poke/grab deformation, and PBR materials (balloon, chrome, jelly, clay).
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # ElasticMesh Interactive Effect
 
-An interactive WebGL2 3D inflated squishy typography and logo mesh originating from React Bits' `<ElasticMesh />`. It transforms any string of text or transparent SVG/PNG logo into a tactile 3D elastic body that can be grabbed, pulled, poked, and dented in real time. It features 2D signed distance field generation, multigrid Poisson inflation, 480 Hz continuum spring lattice simulation, interactive 3D studio tilting, dynamic drop shadows, and 4 physical PBR material finishes (`balloon`, `chrome`, `jelly`, `clay`).
+An interactive WebGL2 3D inflated squishy typography and logo mesh originating component' `<ElasticMesh />`. It transforms any string of text or transparent SVG/PNG logo into a tactile 3D elastic body that can be grabbed, pulled, poked, and dented in real time. It features 2D signed distance field generation, multigrid Poisson inflation, 480 Hz continuum spring lattice simulation, interactive 3D studio tilting, dynamic drop shadows, and 4 physical PBR material finishes (`balloon`, `chrome`, `jelly`, `clay`).
 
 ---
 

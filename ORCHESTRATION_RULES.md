@@ -223,7 +223,7 @@ Always give first priority to the installed interactive skills (`<skill-name>-in
 ---
 
 ## 3. Mandatory SEO, 500+ Keywords Matrix, Meta Architecture, Sitemaps & Google Rank #1 Mandate
-Whenever designing, developing, or optimizing any website, web application, landing page, or digital product, ALWAYS enforce the following search engine dominance protocols based on **Google Search Central Guidelines**, **Lighthouse SEO standards (Addy Osmani)**, and **Agentic SEO audits**:
+Whenever designing, developing, or optimizing any website, web application, landing page, or digital product, ALWAYS enforce the following search engine dominance protocols based on **Google Search Central Guidelines**, **Lighthouse SEO standards **, and **Agentic SEO audits**:
 
 ### A. 500+ Semantic Keywords Matrix & Topical Authority
 - **Exhaustive 500+ Keyword Density Matrix**: Every website must be backed by a comprehensive matrix of 500+ domain-specific, high-volume, long-tail, and LSI (Latent Semantic Indexing) keywords across 5 distinct intent tiers:

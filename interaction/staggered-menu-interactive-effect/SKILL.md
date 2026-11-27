@@ -1,6 +1,6 @@
 ---
 name: staggered-menu-interactive-effect
-description: Integrates interactive StaggeredMenu multi-layer sliding navigation menu components from React Bits into web applications (React, Next.js, and Vanilla HTML/JS with GSAP) with staggered color underlays, kinetic typography cycling, dynamic index numbering, and spring-eased reveal choreography.
+description: Integrates interactive StaggeredMenu multi-layer sliding navigation menu components component into web applications (React, Next.js, and Vanilla HTML/JS with GSAP) with staggered color underlays, kinetic typography cycling, dynamic index numbering, and spring-eased reveal choreography.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-07
@@ -8,7 +8,7 @@ date_added: 2026-11-07
 
 # StaggeredMenu Interactive Effect
 
-An elite, full-screen mobile and desktop staggered sliding navigation menu originating from React Bits' `<StaggeredMenu />`. Built on GSAP timeline choreography, it orchestrates multi-layer colored background cascades, kinetic 3-cycle "Menu" / "Close" text rolling, morphing 90° plus/cross icon rotation to 225°, and staggered typography reveals with automatic decimal-leading counter numbering.
+An elite, full-screen mobile and desktop staggered sliding navigation menu originating component' `<StaggeredMenu />`. Built on GSAP timeline choreography, it orchestrates multi-layer colored background cascades, kinetic 3-cycle "Menu" / "Close" text rolling, morphing 90° plus/cross icon rotation to 225°, and staggered typography reveals with automatic decimal-leading counter numbering.
 
 ---
 

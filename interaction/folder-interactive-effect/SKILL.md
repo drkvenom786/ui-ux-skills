@@ -1,6 +1,6 @@
 ---
 name: folder-interactive-effect
-description: Integrates interactive 3D Folder components (React Bits) with perspective physics, flap/book modes, frosted glass materials, document dragging, click-to-zoom, and mobile-responsive animations into web applications (React, Next.js, and Vanilla HTML/JS).
+description: Integrates interactive 3D Folder components (Interactive Components) with perspective physics, flap/book modes, frosted glass materials, document dragging, click-to-zoom, and mobile-responsive animations into web applications (React, Next.js, and Vanilla HTML/JS).
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-04
@@ -8,7 +8,7 @@ date_added: 2026-11-04
 
 # Folder Interactive 3D Effect
 
-A GPU-accelerated, physics-based interactive 3D folder component (originating from React Bits) that showcases projects, portfolios, documents, or photos inside an authentic skeuomorphic 3D folder with interactive flap opening, glassmorphism, spring physics, card peek/zoom, and drag-and-drop mechanics.
+A GPU-accelerated, physics-based interactive 3D folder component (originating component) that showcases projects, portfolios, documents, or photos inside an authentic skeuomorphic 3D folder with interactive flap opening, glassmorphism, spring physics, card peek/zoom, and drag-and-drop mechanics.
 
 ---
 
@@ -180,6 +180,6 @@ export default function ProjectsSection() {
 
 ## 5. Asset Files
 
-- [Folder.jsx](file:///C:/Users/V%20E%20N%20O%20M/.gemini/config/skills/folder-interactive-effect/assets/Folder.jsx): Full React Bits component source.
+- [Folder.jsx](file:///C:/Users/V%20E%20N%20O%20M/.gemini/config/skills/folder-interactive-effect/assets/Folder.jsx): Full Interactive Components component source.
 - [Folder.css](file:///C:/Users/V%20E%20N%20O%20M/.gemini/config/skills/folder-interactive-effect/assets/Folder.css): 3D perspective, glassmorphism, card typography, and responsive rules.
 - [folder.js](file:///C:/Users/V%20E%20N%20O%20M/.gemini/config/skills/folder-interactive-effect/assets/folder.js): Standalone vanilla JavaScript engine.

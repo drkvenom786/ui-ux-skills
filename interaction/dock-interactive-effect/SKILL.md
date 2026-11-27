@@ -1,6 +1,6 @@
 ---
 name: dock-interactive-effect
-description: Integrates interactive macOS-style Dock components from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with damped harmonic spring magnification, parabolic hop/launch bounce physics, responsive auto-fitting, proximity auto-hide, badges, active indicators, and portal SVG-tailed context menus.
+description: Integrates interactive macOS-style Dock components component into web applications (React, Next.js, and Vanilla HTML/JS) with damped harmonic spring magnification, parabolic hop/launch bounce physics, responsive auto-fitting, proximity auto-hide, badges, active indicators, and portal SVG-tailed context menus.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # Dock Interactive Effect
 
-An interactive macOS-inspired application dock originating from React Bits' `<Dock />`. It delivers smooth damped-spring magnification physics, parabolic launch hop/bounce animations, responsive auto-fitting, proximity auto-hide, badge notifications, active application dots, and glassmorphic SVG-tailed context menus with submenu support and comprehensive keyboard navigation.
+An interactive macOS-inspired application dock originating component' `<Dock />`. It delivers smooth damped-spring magnification physics, parabolic launch hop/bounce animations, responsive auto-fitting, proximity auto-hide, badge notifications, active application dots, and glassmorphic SVG-tailed context menus with submenu support and comprehensive keyboard navigation.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: laser-flow-interactive-effect
-description: Integrates interactive WebGL2 LaserFlow volumetric beam and surface illumination effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with realistic surface impacts, edge light washes, corner spills, atmospheric dust particles, and responsive desktop-only gating.
+description: Integrates interactive WebGL2 LaserFlow volumetric beam and surface illumination effects component into web applications (React, Next.js, and Vanilla HTML/JS) with realistic surface impacts, edge light washes, corner spills, atmospheric dust particles, and responsive desktop-only gating.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-04
@@ -8,7 +8,7 @@ date_added: 2026-11-04
 
 # LaserFlow Interactive Effect
 
-A GPU-accelerated volumetric laser beam and surface lighting engine (originating from React Bits' `LaserFlow`). The shader projects an intense, focused light beam that falls from the top of the viewport or section, impacts the top boundary of an interactive target element (such as a form, card, or container), splashes across its top perimeter, spills down its rounded corners, and scatters glittering dust and lens flares in response to user cursor interaction.
+A GPU-accelerated volumetric laser beam and surface lighting engine (originating component' `LaserFlow`). The shader projects an intense, focused light beam that falls from the top of the viewport or section, impacts the top boundary of an interactive target element (such as a form, card, or container), splashes across its top perimeter, spills down its rounded corners, and scatters glittering dust and lens flares in response to user cursor interaction.
 
 ---
 
@@ -144,6 +144,6 @@ export default function ContactSection() {
 ## 5. Assets
 
 Source code files are saved in `assets/`:
-- [`LaserFlow.jsx`](assets/LaserFlow.jsx): Full React Bits component.
+- [`LaserFlow.jsx`](assets/LaserFlow.jsx): Full Interactive Components component.
 - [`LaserFlow.css`](assets/LaserFlow.css): Fullscreen canvas styling.
 - [`laserflow.js`](assets/laserflow.js): Standalone Vanilla JS WebGL2 implementation with auto-resize and desktop gating.

@@ -1,6 +1,6 @@
 ---
 name: dodge-field-interactive-effect
-description: Integrates interactive DodgeField evasive "catch-me" button and element dodging effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with cursor vector repulsion, nonlinear power falloffs, field boundary clamping/bouncing, patience thresholds, taunt cycling, and catch celebration states.
+description: Integrates interactive DodgeField evasive "catch-me" button and element dodging effects component into web applications (React, Next.js, and Vanilla HTML/JS) with cursor vector repulsion, nonlinear power falloffs, field boundary clamping/bouncing, patience thresholds, taunt cycling, and catch celebration states.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # DodgeField Interactive Effect
 
-An interactive evasive "catch-me" component originating from React Bits' `<DodgeField />`. It transforms buttons, avatars, discount pills, or custom elements into lively game-like targets that dart away when the pointer approaches. It features vector repulsion bearing calculations, customizable power falloffs, boundary clamping/bouncing, patience thresholds (relenting after a given number of attempts), taunt text progressions, and celebratory caught states.
+An interactive evasive "catch-me" component originating component' `<DodgeField />`. It transforms buttons, avatars, discount pills, or custom elements into lively game-like targets that dart away when the pointer approaches. It features vector repulsion bearing calculations, customizable power falloffs, boundary clamping/bouncing, patience thresholds (relenting after a given number of attempts), taunt text progressions, and celebratory caught states.
 
 ---
 

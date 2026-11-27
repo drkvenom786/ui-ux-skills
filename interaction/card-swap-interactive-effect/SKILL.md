@@ -1,6 +1,6 @@
 ---
 name: card-swap-interactive-effect
-description: Integrates interactive CardSwap 3D perspective stacked card swap & fling components from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with spring-damper physics, draggable fling trajectories, cursor parallax, hover spread fanning, and auto-swap timers.
+description: Integrates interactive CardSwap 3D perspective stacked card swap & fling components component into web applications (React, Next.js, and Vanilla HTML/JS) with spring-damper physics, draggable fling trajectories, cursor parallax, hover spread fanning, and auto-swap timers.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-06
@@ -8,7 +8,7 @@ date_added: 2026-11-06
 
 # CardSwap Interactive 3D Stack Effect 🃏🔀
 
-An interactive 3D perspective stacked card carousel originating from React Bits' `<CardSwap />`. It organizes collections of cards (products, testimonials, portfolio items, or media showcases) into a stacked deck in 3D space with continuous spring-damper mechanics, responsive boundary fitting, cursor parallax tracking, and fluid fling gestures that send the front card to the back of the deck with realistic momentum.
+An interactive 3D perspective stacked card carousel originating component' `<CardSwap />`. It organizes collections of cards (products, testimonials, portfolio items, or media showcases) into a stacked deck in 3D space with continuous spring-damper mechanics, responsive boundary fitting, cursor parallax tracking, and fluid fling gestures that send the front card to the back of the deck with realistic momentum.
 
 ---
 

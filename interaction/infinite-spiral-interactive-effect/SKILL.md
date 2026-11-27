@@ -1,6 +1,6 @@
 ---
 name: infinite-spiral-interactive-effect
-description: Integrates interactive InfiniteSpiral 3D cylindrical spiral gallery components from React Bits into web applications (React, Next.js, and Vanilla HTML/JS) with continuous helix layouts, perspective depth scaling, smoothstep edge fading, distance blur, and multi-mode gesture navigation (auto, drag, scroll, all).
+description: Integrates interactive InfiniteSpiral 3D cylindrical spiral gallery components component into web applications (React, Next.js, and Vanilla HTML/JS) with continuous helix layouts, perspective depth scaling, smoothstep edge fading, distance blur, and multi-mode gesture navigation (auto, drag, scroll, all).
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # InfiniteSpiral Interactive Effect
 
-An interactive 3D cylindrical helix gallery component originating from React Bits' `<InfiniteSpiral />`. It organizes images, links, or portfolio cards into a continuous looping 3D spiral with true CSS 3D perspective transforms, dynamic distance blur, edge fade attenuation, and smooth multi-mode navigation (continuous auto-rotation, touch/pointer dragging, and page scroll synchronization).
+An interactive 3D cylindrical helix gallery component originating component' `<InfiniteSpiral />`. It organizes images, links, or portfolio cards into a continuous looping 3D spiral with true CSS 3D perspective transforms, dynamic distance blur, edge fade attenuation, and smooth multi-mode navigation (continuous auto-rotation, touch/pointer dragging, and page scroll synchronization).
 
 ---
 

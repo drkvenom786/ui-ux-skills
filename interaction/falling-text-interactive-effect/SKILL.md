@@ -1,6 +1,6 @@
 ---
 name: falling-text-interactive-effect
-description: Integrates interactive FallingText 2D physics kinetic typography effects from React Bits into web applications (React, Next.js, and Vanilla HTML/JS with Matter.js) with rigid-body collisions, staggered drops, pointer drag constraints, kinetic cursor swipe kicks, and spring restoration.
+description: Integrates interactive FallingText 2D physics kinetic typography effects component into web applications (React, Next.js, and Vanilla HTML/JS with Matter.js) with rigid-body collisions, staggered drops, pointer drag constraints, kinetic cursor swipe kicks, and spring restoration.
 risk: low
 source: antigravity-custom-skills
 date_added: 2026-11-05
@@ -8,7 +8,7 @@ date_added: 2026-11-05
 
 # FallingText Interactive Effect
 
-A 2D physics kinetic typography engine originating from React Bits' `<FallingText />`. It converts sentences or letters into physical rigid bodies powered by **Matter.js**, letting typography tumble, bounce, collide, and scatter under realistic gravity. Users can grab, toss, or swipe fallen pieces with their cursor, and words spring smoothly back into place after settling.
+A 2D physics kinetic typography engine originating component' `<FallingText />`. It converts sentences or letters into physical rigid bodies powered by **Matter.js**, letting typography tumble, bounce, collide, and scatter under realistic gravity. Users can grab, toss, or swipe fallen pieces with their cursor, and words spring smoothly back into place after settling.
 
 ---
 
