@@ -26,6 +26,7 @@ Strict protocols that override average AI generation defaults with real spatial 
 | [**`website-color-combinations`**](design/website-color-combinations/) | Color Systems | Onething Design 2026 | 45 battle-tested palettes across 9 styles, WCAG 4.5:1 / 3:1 contrast auditing, 60-30-10 distribution, and tokens. |
 | [**`agentic-seo`**](design/agentic-seo/) | Search & Rank #1 | Bhanunamikaze | LLM-first SEO audit engine with 89 scripts, 16 sub-skills, 10 specialist agents, 500+ keyword topical clusters, schema validation, and ranking plans. |
 | [**`web-quality-seo`**](design/web-quality-seo/) | Technical SEO | Addy Osmani (Chrome) | Google Lighthouse SEO, Core Web Vitals, crawlability, robots.txt, XML sitemaps, structured data, and agentic AI crawler controls. |
+| [**`unslop`**](design/unslop/) | Anti-Slop & Polish | Damir Sokolovsky | Redline review pipeline that eliminates AI slop (purple glows, generic blobs, emoji labels) and crafts intentional, product-driven character across 9 passes. |
 
 ---
 
@@ -89,6 +90,10 @@ ui-ux-skills/
 │   ├── web-quality-seo/
 │   │   ├── SKILL.md
 │   │   └── references/ (STRUCTURED-DATA.md)
+│   ├── unslop/
+│   │   ├── SKILL.md
+│   │   ├── references/ (signs, tokens, visuals, effects)
+│   │   └── scripts/ (snapshot, story, story-path)
 │   └── website-color-combinations/
 │       ├── SKILL.md
 │       └── assets/ (palettes.json, color-utils.js)
