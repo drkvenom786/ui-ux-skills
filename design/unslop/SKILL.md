@@ -10,6 +10,11 @@ metadata:
 
 # Unslop
 
+> **Pipeline Execution Order — Step 2 of 5 (`After Color, Before Motion`)**:
+> 1. **Prerequisite**: Select your 60-30-10 palette and CSS color tokens in **`website-color-combinations`** (Step 1) first.
+> 2. **This Step**: Define the 5-line Product Direction, strip AI slop (generic glows, emoji clutter, purple gradients, off-grid padding), and enforce crisp craft and the 4px spacing scale.
+> 3. **Next Step**: Build the layout, motion choreography, and 3D hero using **`motion-ui-design`** + **`prompts/`** (Step 3) -> **`interaction/` or `components/`** *(only if user requests interactions)* (Step 4) -> **`agentic-seo` + `web-quality-seo`** *(last)* (Step 5).
+
 unslop was created by the Design System, who started the Unslopping series on X. It is licensed under CC BY 4.0, so keep this credit in any copy or adaptation.
 
 Vibecoded UI fails in the same predictable ways. Every surface glows, every label has an emoji, spacing is whatever the model typed that day, and the copy shouts. Unslopping fixes the craft and keeps the product. The features, content and order of sections stay. What changes is that every size, color, word and image becomes deliberate.

@@ -3,6 +3,15 @@
 Skill for designing and building award-winning interactive 3D websites, threeui.com,
 21st.dev, and interactive UI Pro templates (Arclight, 3D Portfolio, etc.).
 
+## Pipeline Execution Order — Step 3 of 5 (`After Color & Unslop`)
+1. **Prerequisites**:
+   - **Step 1 (`website-color-combinations`)**: Lock the 60-30-10 color tokens and high-contrast values first.
+   - **Step 2 (`unslop`)**: Establish the 5-line Product Direction, 4px grid, and zero-slop craft rules second.
+2. **This Step (`motion-ui-design` + `prompts/`)**: Apply the Design DNA, section recipes, and curated scene specs from `prompts/` tailored to your Step 1 palette and Step 2 direction.
+3. **Next Steps**:
+   - **Step 4 (Conditional)**: ONLY if the user explicitly asks for interactions, integrate interactive components from `interaction/` (`<skill-name>-interactive-effect`) or `components/` (`interactive-components`). Otherwise skip Step 4.
+   - **Step 5 (Final)**: Always finish with SEO (`agentic-seo` + `web-quality-seo`).
+
 ## When to use
 Any request for: 3D website, motion site, interactive landing page, awwwards-style site,
 animated portfolio, SaaS landing with hero motion, WebGL/Three.js scenes.

@@ -7,7 +7,21 @@ The repository is structured into three specialized domains:
 - [**`interaction/`**](#-interaction-systems-interaction): Curated, physics-driven interactive UI/UX components (React/Next.js + Standalone Vanilla JS).
 - [**`components/`**](#-ui-component-library-221-components-components): Complete modular library of **221 components** across Animations, Backgrounds, Components, Micro, and TextAnimations in JSX, Tailwind, and TypeScript.
 
-> **[Master Interaction & UI/UX Orchestration Rules](ORCHESTRATION_RULES.md)**: Strict rules for typography-background pairings, light backgrounds, multi-image galleries (InfiniteSpiral continuous two-section bridging), single-image water refraction (WarpText), card counts (Lanyard freedom mandate, Folder, CardSwap, LaserFlow in last section), subheadings calm at rest with click wave only, zero margin spaces across all devices, low natural glow levels, zero browser alerts, strict SVG icons (zero emojis), and mobile navbar enforcement.
+> **[Master Interaction & UI/UX Orchestration Rules](ORCHESTRATION_RULES.md)**: Defines the **Mandatory 5-Phase Execution Pipeline** plus strict technical rules for typography-background pairings, light mode contrast, multi-image galleries, single-image water refraction, card architecture, zero margin spacing, low glow levels, custom toasts, strict SVG icons, mobile navigation, and SEO dominance.
+
+---
+
+## 🧭 Mandatory 5-Phase Execution Pipeline
+
+Always use these skills in the exact order below when creating or upgrading any website or web application:
+
+| Phase | Stage | Skill / Directory | Execution Rule |
+|:---:|:---|:---|:---|
+| **1** | **Color Combination** | [`website-color-combinations`](design/website-color-combinations/) | **Start here first.** Pick a harmonious 60-30-10 palette, define semantic CSS tokens, and verify WCAG 2.1 contrast ratios before writing layout code. |
+| **2** | **Anti-Slop Craft** | [`unslop`](design/unslop/) | **Run second.** Define the 5-line Product Direction, enforce the 4px spacing grid, strip AI slop (generic glows, emoji clutter, purple gradients), and polish chrome. |
+| **3** | **Motion UI & Prompts** | [`motion-ui-design`](design/motion-ui-design/) | **Run third.** Architect the hero, sections, and scroll storytelling using the Motion UI stack and curated build specs in [`prompts/`](design/motion-ui-design/prompts/). |
+| **4** | **Interactions *(Conditional)*** | [`interaction/`](interaction/) or [`components/`](components/) | **Run ONLY if the user asks for interactions.** Choose physics/WebGL effects from `interaction/` or modular widgets from `components/`, following all placement rules in [`ORCHESTRATION_RULES.md`](ORCHESTRATION_RULES.md). |
+| **5** | **SEO *(Final Step)*** | [`agentic-seo`](design/agentic-seo/) + [`web-quality-seo`](design/web-quality-seo/) | **Always run last.** After visual craft, motion, and interactions are complete, embed the 500+ keywords matrix, meta/social tags, Schema.org JSON-LD, `sitemap.xml`, `robots.txt`, and CWV/AEO checks. |
 
 ---
 
@@ -125,6 +139,7 @@ ui-ux-skills/
 │       ├── SKILL.md
 │       └── assets/ (palettes.json, color-utils.js)
 ├── interaction/
+│   ├── README.md
 │   ├── antigravity-interactive-effect/
 │   ├── ballpit-interactive-effect/
 │   ├── card-swap-interactive-effect/

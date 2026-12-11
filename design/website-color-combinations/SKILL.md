@@ -8,6 +8,12 @@ description: Expert website color palette selection, color harmony theory, WCAG 
 A comprehensive, production-grade guide and design token system for selecting, balancing, and implementing website color palettes. Based on research from [Modern Web Design](#), cognitive visual psychology (Lindgaard et al., 2006), and W3C WCAG 2.1 accessibility benchmarks.
 
 > [!IMPORTANT]
+> **Pipeline Execution Order — Step 1 of 5 (`Color Combination First`)**
+> 1. **ALWAYS start here first** before writing layout, motion, interactions, or SEO.
+> 2. Pick a harmonious 60-30-10 color palette, audit WCAG contrast ($\ge 4.5:1$ text / $\ge 3:1$ UI / $\ge 7:1$ light mode ink), and lock semantic CSS tokens (`--color-canvas`, `--color-surface`, `--color-text-primary`, `--color-accent-cta`).
+> 3. **Next Step**: Hand off these locked tokens to **`unslop`** (Step 2) -> **`motion-ui-design`** + **`prompts/`** (Step 3) -> **`interaction/` or `components/`** *(only if user requests interactions)* (Step 4) -> **SEO** *(last)* (Step 5).
+
+> [!IMPORTANT]
 > People form an initial impression of a website in approximately **50 milliseconds**—long before they read a single headline. Color is the primary sensory anchor that establishes immediate credibility, dictates visual hierarchy, guides interactive actions, and solidifies brand recall.
 
 ---

@@ -1,6 +1,39 @@
 # Master UI/UX & Interaction Orchestration Rules ⚡🎨
 
-A definitive, production-grade specification for orchestrating interactive typography, physics-based UI components, section-by-section WebGL backgrounds, multi-image helices, card stacks, responsive edge-to-edge layouts, and mobile navigation across modern web applications.
+A definitive, production-grade specification for executing design, anti-slop polish, motion UI architecture, conditional interactive effects, modular components, and SEO dominance in strict sequence across modern web applications.
+
+---
+
+## 0. Mandatory 5-Phase Execution Pipeline (Skill Usage Order)
+
+Every website, landing page, or web application MUST follow this exact sequential workflow from start to finish:
+
+```mermaid
+flowchart LR
+  P1["1. Color Combination<br/>(website-color-combinations)"] --> P2["2. Anti-Slop Craft<br/>(unslop)"]
+  P2 --> P3["3. Motion UI Design<br/>(motion-ui-design + prompts/)"]
+  P3 -->|User asks for interactions| P4["4. Interactions & Components<br/>(interaction/ or components/)"]
+  P3 -->|No interactions requested| P5["5. Final SEO Pass<br/>(agentic-seo + web-quality-seo)"]
+  P4 --> P5
+```
+
+1. **Phase 1 — Select a Strong Color Combination (`design/website-color-combinations`)**:
+   - Always begin here before designing layout or motion.
+   - Choose a cohesive, domain-fitted palette (60-30-10 visual hierarchy), map semantic CSS tokens (`--color-canvas`, `--color-surface`, `--color-text-primary`, `--color-accent-cta`), verify WCAG contrast ($\ge 4.5:1$ normal text / $\ge 7:1$ light mode ink), and calibrate dark/light modes.
+2. **Phase 2 — Apply Anti-Slop Polish & Product Direction (`design/unslop`)**:
+   - Establish the 5-line Product Direction (*Product, Character, World, Moments, Signature*).
+   - Strip away generic AI slop (purple gradients, glowing chrome blobs, emoji headers, uneven padding, generic copy). Lock spacing onto a strict 4px grid, unify stroke icons, and focus visual richness onto one or two meaningful moments.
+3. **Phase 3 — Build Layout & Motion with Prompts (`design/motion-ui-design` + `prompts/`)**:
+   - Construct the hero, sections, scroll storytelling, typography choreography, and single hero 3D/visual focal point using `motion-ui-design` and its scene specs in `design/motion-ui-design/prompts/` (paired with `awwwards-hero` / `awwwards-sections` / `awwwards-motion` where applicable).
+   - Strictly inherit the Phase 1 palette and Phase 2 unslopped craft.
+4. **Phase 4 — Conditional Interactions (`interaction/` or `components/`)**:
+   - **ONLY activate Phase 4 when the user explicitly requests interactions or interactive effects.**
+   - Integrate standalone/React interactive engines from `interaction/` (`<skill-name>-interactive-effect`) or select from the 221 modular components in `components/` (`interactive-components`).
+   - Whenever Phase 4 is active, strictly obey all placement, card count, typography pairing, zero-audio, low-glow, mobile-nav, and zero-margin mandates in Section 2 below.
+   - If the user does NOT ask for interactions, skip Phase 4 and keep the clean, intentional site produced in Phases 1–3.
+5. **Phase 5 — Final SEO Hardening (`design/agentic-seo` + `design/web-quality-seo`)**:
+   - **Always execute SEO last**, once UI, color, motion, and any requested interactions are complete.
+   - Apply the 500+ semantic keywords matrix, `<head>` meta & social graph tags (OpenGraph, Twitter/X), canonical links, Schema.org JSON-LD structured data, valid `sitemap.xml` and `robots.txt` (including AI search crawlers), Core Web Vitals checks, and AEO/GEO content structuring.
 
 ---
 
@@ -11,8 +44,10 @@ A definitive, production-grade specification for orchestrating interactive typog
 
 ---
 
-## 2. Interactive Skills STRICT Priority Mandate
-Always give first priority to the installed interactive skills (`<skill-name>-interactive-effect`) instead of improvising generic transitions or using generic motion libraries:
+## 2. Interactive Skills Priority & Rules (Phase 4 — Conditional on User Request)
+> **Trigger Rule**: Only integrate components from `interaction/` (`<skill-name>-interactive-effect`) or `components/` (`interactive-components`) during **Phase 4** when the user asks for interactions (after Phase 1 Color, Phase 2 Unslop, and Phase 3 Motion UI Design).
+
+When interactions are requested, always give first priority to the installed interactive skills (`<skill-name>-interactive-effect`) and `components/` catalog instead of improvising generic transitions:
 
 ### A. Section-by-Section Background Differentiation Mandate
 > [!IMPORTANT]

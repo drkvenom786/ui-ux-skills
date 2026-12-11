@@ -1,5 +1,10 @@
 # Modular UI Component Library (221 Components) ⚡✨
 
+> **Pipeline Execution Order — Step 4 of 5 (`Conditional — ONLY IF User Requests Interactions`)**:
+> 1. **Prerequisites**: Always finish **Step 1 (`design/website-color-combinations`)** -> **Step 2 (`design/unslop`)** -> **Step 3 (`design/motion-ui-design` + `prompts/`)** before choosing components here.
+> 2. **Trigger Condition**: Select components from `components/` (or specialized engines from `../interaction/`) **ONLY when the user asks for interactions**.
+> 3. **Rules & Final Step**: Adhere to [`../ORCHESTRATION_RULES.md`](../ORCHESTRATION_RULES.md) and finish with **Step 5 SEO (`design/agentic-seo` + `design/web-quality-seo`)** last.
+
 A production-ready collection of **221 modular animated UI components**, WebGL shader backgrounds, tactile micro-interactions, and kinetic typography for modern web applications.
 
 ## 📦 Available Code Variants

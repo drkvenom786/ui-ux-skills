@@ -9,6 +9,10 @@ metadata:
 
 # SEO optimization
 
+> **Pipeline Execution Order — Step 5 of 5 (`Final Phase — Always Run SEO Last`)**:
+> 1. **Prerequisites**: Run SEO **last**, only after completing **Step 1 (`website-color-combinations`)** -> **Step 2 (`unslop`)** -> **Step 3 (`motion-ui-design` + `prompts/`)** -> **Step 4** *(if requested: `interaction/` or `components/`)*.
+> 2. **Final Hardening**: Implement `<head>` meta tags, canonical URLs, JSON-LD structured data, `sitemap.xml`, `robots.txt`, Core Web Vitals, and crawlability checks on the finished site.
+
 Search engine optimization based on Lighthouse SEO audits and Google Search guidelines. Focus on technical SEO, on-page optimization, and structured data.
 
 ## Evidence-led audit workflow

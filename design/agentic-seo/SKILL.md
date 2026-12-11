@@ -11,6 +11,14 @@ description: >
 
 # SEO Skill (Agentic / Claude / Codex)
 
+> **Pipeline Execution Order — Step 5 of 5 (`Final Phase — Always Run SEO Last`)**:
+> 1. **Prerequisites**: Execute SEO **only after** completing:
+>    - **Step 1**: `website-color-combinations` (Palette & contrast)
+>    - **Step 2**: `unslop` (Clean craft, spacing, semantic structure)
+>    - **Step 3**: `motion-ui-design` + `prompts/` (Hero, sections & motion layout)
+>    - **Step 4** *(if requested)*: `interaction/` or `components/` (Interactive components)
+> 2. **Final Hardening**: Now apply complete on-page & technical SEO (500+ semantic keywords matrix, `<head>` meta & OpenGraph/Twitter tags, canonicals, JSON-LD Schema.org, `sitemap.xml`, `robots.txt` with AI bots, CWV & AEO/GEO audit).
+
 LLM-first SEO analysis skill with 16 specialized sub-skills, 10 specialist agents, and 89 scripts for website, blog, and GitHub repository optimization.
 
 ## Deterministic Trigger Mapping
