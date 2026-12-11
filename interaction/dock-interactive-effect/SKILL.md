@@ -8,7 +8,9 @@ date_added: 2026-11-05
 
 # Dock Interactive Effect
 
-An interactive macOS-inspired application dock originating component' `<Dock />`. It delivers smooth damped-spring magnification physics, parabolic launch hop/bounce animations, responsive auto-fitting, proximity auto-hide, badge notifications, active application dots, and glassmorphic SVG-tailed context menus with submenu support and comprehensive keyboard navigation.
+> **Scope Rule (Desktop Only — NEVER Mobile Bottom Navigation)**: Use `Dock` strictly for desktop/tablet application launchers or toolbars. **NEVER place a bottom dock or bottom navbar on mobile viewports (`max-width: 768px`)** — mobile navigation MUST always use **`staggered-menu-interactive-effect`** (`StaggeredMenu`).
+
+An interactive macOS-inspired application dock component (`<Dock />`). It delivers smooth damped-spring magnification physics, parabolic launch hop/bounce animations, responsive auto-fitting, proximity auto-hide, badge notifications, active application dots, and glassmorphic SVG-tailed context menus with submenu support and comprehensive keyboard navigation.
 
 ---
 

@@ -7,7 +7,7 @@ The repository is structured into three specialized domains:
 - [**`interaction/`**](#-interaction-systems-interaction): Curated, physics-driven interactive UI/UX components (React/Next.js + Standalone Vanilla JS).
 - [**`components/`**](#-ui-component-library-221-components-components): Complete modular library of **221 components** across Animations, Backgrounds, Components, Micro, and TextAnimations in JSX, Tailwind, and TypeScript.
 
-> **[Master Interaction & UI/UX Orchestration Rules](ORCHESTRATION_RULES.md)**: Defines the **Mandatory 5-Phase Execution Pipeline** plus strict technical rules for typography-background pairings, light mode contrast, multi-image galleries, single-image water refraction, card architecture, zero margin spacing, low glow levels, custom toasts, strict SVG icons, mobile navigation, and SEO dominance.
+> **[Master Interaction & UI/UX Orchestration Rules](ORCHESTRATION_RULES.md)**: Defines the **Mandatory 5-Phase Execution Pipeline** plus strict technical rules for typography-background pairings, light mode contrast, multi-image galleries, single-image water refraction, card architecture, zero margin spacing, low glow levels, custom toasts, strict SVG icons, mobile navigation (`StaggeredMenu` — never bottom navigation), and SEO dominance.
 
 ---
 

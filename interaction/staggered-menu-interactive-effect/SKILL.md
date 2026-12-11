@@ -8,7 +8,9 @@ date_added: 2026-11-07
 
 # StaggeredMenu Interactive Effect
 
-An elite, full-screen mobile and desktop staggered sliding navigation menu originating component' `<StaggeredMenu />`. Built on GSAP timeline choreography, it orchestrates multi-layer colored background cascades, kinetic 3-cycle "Menu" / "Close" text rolling, morphing 90° plus/cross icon rotation to 225°, and staggered typography reveals with automatic decimal-leading counter numbering.
+> **Mandatory Mobile Navigation Rule**: On mobile viewports (`max-width: 768px`), **ALWAYS use `StaggeredMenu`** (`position="right"` or `"left"`, triggered from the top header bar/corner) as the mobile navigation drawer. **NEVER use a bottom navigation bar or bottom dock (`dock-interactive-effect`) on mobile.**
+
+An elite, full-screen mobile and desktop staggered sliding navigation menu component (`<StaggeredMenu />`). Built on GSAP timeline choreography, it orchestrates multi-layer colored background cascades, kinetic 3-cycle "Menu" / "Close" text rolling, morphing 90° plus/cross icon rotation to 225°, and staggered typography reveals with automatic decimal-leading counter numbering.
 
 ---
 

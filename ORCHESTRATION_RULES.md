@@ -162,9 +162,9 @@ When interactions are requested, always give first priority to the installed int
 - **Specular Lighting & Edge Hover**: ALWAYS use `specular-border-interactive-effect` (`specular.js`, `SpecularButton.css`) for raytraced perimeter borders on primary action buttons and cards.
   - **Corner Radius Matching Mandate**: Whenever applying border glow or specular border lighting effects, **ALWAYS make sure that the glow line and the border of the element match perfectly at all corners if the element has any `border-radius`**.
   - **Zero Corner Distortion**: The illuminated glow beam must seamlessly hug the curved corner arcs rather than cutting across or rendering as sharp $90^\circ$ rectangles. Always inherit `parseFloat(window.getComputedStyle(el).borderRadius)` and trace with exact matching `roundRect` or SDF rounded corner arcs. If using CSS pseudo-elements, strictly enforce `border-radius: inherit !important;`.
-- **Application Dock & Launcher**: ALWAYS use `dock-interactive-effect` (`dock.js`, `Dock.css`) with cosine-squared magnification and parabolic click hops.
-- **Navigation Bars**: ALWAYS use `pill-nav-interactive-effect` (`pillnav.js`, `PillNav.css`) for floating desktop and tablet navigation bars with ink-fill rollout and spring gliding pills.
-- **Mobile Navigation & Staggered Menus**: ALWAYS use `staggered-menu-interactive-effect` (`staggeredmenu.js`, `StaggeredMenu.css`, `StaggeredMenu.jsx`) for full-screen and slide-over mobile navigation with cascading color prelayers, rotating cross toggle, kinetic text cycling, and dynamic index numbering.
+- **Desktop Application Dock & Launcher**: Use `dock-interactive-effect` (`dock.js`, `Dock.css`) for desktop app launchers ONLY — **NEVER use a bottom dock or bottom bar for mobile navigation**.
+- **Desktop / Tablet Navigation Bars**: Use `pill-nav-interactive-effect` (`pillnav.js`, `PillNav.css`) for floating desktop and tablet navigation bars with ink-fill rollout and spring gliding pills.
+- **Mobile Navigation (ALWAYS StaggeredMenu — NEVER Bottom Nav)**: ALWAYS use `staggered-menu-interactive-effect` (`staggeredmenu.js`, `StaggeredMenu.css`, `StaggeredMenu.jsx`) as the mobile navigation drawer (`max-width: 768px`) with cascading color prelayers, rotating cross toggle, kinetic text cycling, and dynamic index numbering — triggered from the top header bar/corner, NEVER placed at the bottom of the screen.
 
 ---
 
@@ -227,12 +227,10 @@ When interactions are requested, always give first priority to the installed int
   - Laptop (`1024px – 1279px`)
   - Tablet (`768px – 1023px`)
   - Small Android & iOS mobile devices (`360px – 767px`)
-- **Strict Mobile Navbar Mandate**:
+- **Strict Mobile Navbar Mandate (`StaggeredMenu` ONLY — NEVER Bottom Bar/Dock)**:
   - **NEVER** display the desktop horizontal top navbar on mobile devices.
-  - On viewports with `max-width: 768px`, the top navigation must be completely hidden and replaced with:
-    1. A floating bottom application dock (`dock-interactive-effect`), OR
-    2. A clean, smooth slide-over mobile drawer sheet, OR
-    3. A floating mobile pill menu (`pill-nav-interactive-effect`).
+  - **STRICT BAN ON BOTTOM MOBILE NAVIGATION**: **NEVER** put a bottom navbar, bottom tab bar, or bottom dock (`dock-interactive-effect`) on mobile devices.
+  - On viewports with `max-width: 768px`, the desktop navigation MUST be hidden and replaced exclusively with **`staggered-menu-interactive-effect`** (`StaggeredMenu`, opening from the top corner as a full-height left/right slide-over panel — never a bottom dock or bottom menu).
 
 ---
 

@@ -21,7 +21,7 @@ Every directory contains:
 | [`antigravity-interactive-effect`](antigravity-interactive-effect/) | Particles | Instanced magnetic particle rings (explicit request only, low opacity) |
 | [`ballpit-interactive-effect`](ballpit-interactive-effect/) | 3D Physics | Interactive 3D PBR spheres with spatial-hash collisions |
 | [`card-swap-interactive-effect`](card-swap-interactive-effect/) | 3D Cards | Right-flank draggable card showcase deck (5+ cards) |
-| [`dock-interactive-effect`](dock-interactive-effect/) | Navigation | Responsive magnification application dock (desktop & mobile) |
+| [`dock-interactive-effect`](dock-interactive-effect/) | Desktop Dock | Responsive magnification application dock (desktop launchers only — NEVER mobile bottom nav) |
 | [`dodge-field-interactive-effect`](dodge-field-interactive-effect/) | Micro-Interaction | Evasive cursor-repelled button mechanics |
 | [`dotfield-interactive-effect`](dotfield-interactive-effect/) | Backgrounds | WebGL2 lens-warped dot grid (pair hero title with `ParticleText`) |
 | [`elastic-mesh-interactive-effect`](elastic-mesh-interactive-effect/) | 3D Typography | Inflated deformable SDF typography and shapes |
@@ -39,5 +39,5 @@ Every directory contains:
 | [`sling-button-interactive-effect`](sling-button-interactive-effect/) | Micro-Interaction | Slingshot catenary pull-to-send button physics |
 | [`specular-border-interactive-effect`](specular-border-interactive-effect/) | Surfaces | Cursor-tracked rounded perimeter specular border lighting |
 | [`splash-cursor-interactive-effect`](splash-cursor-interactive-effect/) | Cursors | Fluid ink dynamics with soft organic click splashes |
-| [`staggered-menu-interactive-effect`](staggered-menu-interactive-effect/) | Navigation | Multi-layer GSAP slide-over drawer navigation |
+| [`staggered-menu-interactive-effect`](staggered-menu-interactive-effect/) | Mobile Navigation | **Mandatory mobile nav (`max-width: 768px`)** — top-corner slide-over GSAP staggered drawer (never bottom nav/dock) |
 | [`warp-text-interactive-effect`](warp-text-interactive-effect/) | Typography / Images | Optical liquid refraction for headlines, subheadings (`clickWaveOnly`), multi-line copy, and single images |
