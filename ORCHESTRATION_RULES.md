@@ -23,8 +23,9 @@ flowchart LR
 2. **Phase 2 — Apply Anti-Slop Polish & Product Direction (`design/unslop`)**:
    - Establish the 5-line Product Direction (*Product, Character, World, Moments, Signature*).
    - Strip away generic AI slop (purple gradients, glowing chrome blobs, emoji headers, uneven padding, generic copy). Lock spacing onto a strict 4px grid, unify stroke icons, and focus visual richness onto one or two meaningful moments.
-3. **Phase 3 — Build Layout & Motion with Prompts (`design/motion-ui-design` + `prompts/`)**:
-   - Construct the hero, sections, scroll storytelling, typography choreography, and single hero 3D/visual focal point using `motion-ui-design` and its scene specs in `design/motion-ui-design/prompts/` (paired with `awwwards-hero` / `awwwards-sections` / `awwwards-motion` where applicable).
+3. **Phase 3 — Build Layout & Scroll-Driven Motion with Prompts (`design/motion-ui-design` + `prompts/`)**:
+   - Construct the hero, sections, and **scroll-driven effects** (pinned sections, horizontal scroll galleries, scrub timelines, parallax layers, sticky storytelling, Lenis smooth scrolling) using `motion-ui-design` and its scene specs in `design/motion-ui-design/prompts/` (paired with `awwwards-hero` / `awwwards-sections` / `awwwards-motion` where applicable).
+   - **STRICT RULE — Focus on Scroll Effects, NOT Meaningless Hero 3D Spheres/Blobs**: Motion design does **not** mean adding a random 3D sphere, distorted torus, or floating geometric shape in the header/hero when it makes no sense for the product. Keep the hero grounded in authentic domain visuals, editorial typography, and scroll-linked depth unless a product-specific 3D object is genuinely called for.
    - Strictly inherit the Phase 1 palette and Phase 2 unslopped craft.
 4. **Phase 4 — Conditional Interactions (`interaction/` or `components/`)**:
    - **ONLY activate Phase 4 when the user explicitly requests interactions or interactive effects.**

@@ -19,7 +19,7 @@ Always use these skills in the exact order below when creating or upgrading any 
 |:---:|:---|:---|:---|
 | **1** | **Color Combination** | [`website-color-combinations`](design/website-color-combinations/) | **Start here first.** Pick a harmonious 60-30-10 palette, define semantic CSS tokens, and verify WCAG 2.1 contrast ratios before writing layout code. |
 | **2** | **Anti-Slop Craft** | [`unslop`](design/unslop/) | **Run second.** Define the 5-line Product Direction, enforce the 4px spacing grid, strip AI slop (generic glows, emoji clutter, purple gradients), and polish chrome. |
-| **3** | **Motion UI & Prompts** | [`motion-ui-design`](design/motion-ui-design/) | **Run third.** Architect the hero, sections, and scroll storytelling using the Motion UI stack and curated build specs in [`prompts/`](design/motion-ui-design/prompts/). |
+| **3** | **Motion UI & Prompts** | [`motion-ui-design`](design/motion-ui-design/) | **Run third.** Focus primarily on **scroll-driven effects** (parallax, pinned showcases, scrub reveals, sticky storytelling) using the Motion UI stack and [`prompts/`](design/motion-ui-design/prompts/) — never add meaningless 3D spheres or decorative blobs to the header. |
 | **4** | **Interactions *(Conditional)*** | [`interaction/`](interaction/) or [`components/`](components/) | **Run ONLY if the user asks for interactions.** Choose physics/WebGL effects from `interaction/` or modular widgets from `components/`, following all placement rules in [`ORCHESTRATION_RULES.md`](ORCHESTRATION_RULES.md). |
 | **5** | **SEO *(Final Step)*** | [`agentic-seo`](design/agentic-seo/) + [`web-quality-seo`](design/web-quality-seo/) | **Always run last.** After visual craft, motion, and interactions are complete, embed the 500+ keywords matrix, meta/social tags, Schema.org JSON-LD, `sitemap.xml`, `robots.txt`, and CWV/AEO checks. |
 
@@ -36,7 +36,7 @@ Strict protocols that override average AI generation defaults with real spatial 
 | [**`awwwards-sections`**](design/awwwards-sections/) | Frontend | Below-the-fold sections pipeline: bento grids, pricing cards, feature showcases, and footers with zero slop. |
 | [**`brandkit-gen`**](design/brandkit-gen/) | Identity | Studio-grade brand boards, logo concepts, and brand guidelines decks with 8-phase quality gates. |
 | [**`imagegen-frontend`**](design/imagegen-frontend/) | Art Direction | Frontend image direction for generating implementation-friendly website section reference visuals. |
-| [**`motion-ui-design`**](design/motion-ui-design/) | 3D Motion Sites | Blueprint for building award-winning 3D sites (R3F, GSAP, Lenis, Framer Motion) with curated scene recipes and prompt presets. |
+| [**`motion-ui-design`**](design/motion-ui-design/) | Scroll & Motion | Blueprint for scroll-driven websites (GSAP ScrollTrigger, Lenis, Framer Motion) with curated scene recipes and prompt presets — zero random hero 3D shapes. |
 | [**`pixel-perfect`**](design/pixel-perfect/) | Image-to-Code | Exact design replica pipeline across 7 layers (grid, type, color, spacing, components, atmosphere, interaction). |
 | [**`visual-redesign`**](design/visual-redesign/) | Redesign | Surgical aesthetic upgrade for existing React code without breaking functional business logic or state. |
 | [**`website-color-combinations`**](design/website-color-combinations/) | Color Systems | 45 battle-tested palettes across 9 styles, WCAG 4.5:1 / 3:1 contrast auditing, 60-30-10 distribution, and tokens. |
